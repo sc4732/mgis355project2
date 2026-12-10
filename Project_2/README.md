@@ -5,7 +5,9 @@ A machine learning project that predicts whether an online shopping session will
 # Links
 
 GITHUB LINK: https://github.com/sc4732/mgis355project2 
-APP LINK: 
+
+APP LINK: https://mgis355project2-u9yg2mxsft8z4puayssqjx.streamlit.app/ 
+
 VIDEO LINK:
 
 ## Project Overview
