@@ -8,7 +8,7 @@ GITHUB LINK: https://github.com/sc4732/mgis355project2
 
 APP LINK: https://mgis355project2-u9yg2mxsft8z4puayssqjx.streamlit.app/ 
 
-VIDEO LINK:
+VIDEO LINK: https://rit.zoom.us/rec/share/G78zw475oy83Dvvc4Rm9r12FcWPrP1zgGuZscA8ZOvOuoB2dFbKR3zxHgPn90LRp.8YmkAowrhl64SxvZ
 
 ## Project Overview
 
